@@ -6,7 +6,7 @@ Galindez, Iván
 Sosa, Emiliano
 
 
-1 - Justificación del Proyecto
+### 1 - Justificación del Proyecto
 
 Nuestro proyecto se basará en una comunidad para bateristas. Sera un foro público y abarcará temas de conversación como baterías acústicas, baterías electrónicas, cuerpos, fierros, soportes, platillos, accesorios, parches, palillos, se podrá comprar y vender, recibir concejos, abrir debates, publicar fechas de clínicas. Cualquier otro tema que no tenga que ver con los nombrados serán eliminados.
 Como objetivo tendremos que los usuarios puedan intercambiar opiniones, responder, preguntar, compartir nuevas técnicas, solicitar consejos y poder comprar o vender cualquier tipo de elemento relacionado con partes de batería.
