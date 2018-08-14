@@ -17,7 +17,7 @@ En el caso de los usuarios que tengan buena conducta se les otorgar ciertos punt
 Para el caso de los usuarios molestos se establecerán controles de límites de comentarios, se los podrá expulsar temporalmente o permanentemente cuando cometan faltas como insultar, descontrolar el foro, etc.
 La motivación que tuvimos es que a nivel país no hay un foro en donde se puedan realizar todos nuestros objetivos, si bien existen algunas alternativas son de otros países, por lo tanto, la comprar y venta se nos hace más difícil y lleva más tiempo.
 
-2 – Análisis comparativo
+### 2 – Análisis comparativo
 
 Al tratarse de un foro solo existen alternativas Online. A continuación, listaremos algunas alternativas existentes con sus ventajas y desventajas.
 https://www.batacas.com/ :
@@ -56,7 +56,7 @@ No permite la opción de denunciar publicaciones o comentarios.
 Solo permite conectarte por medio de Facebook.
 Al ser un foro tan grande hay secciones, pero solo para identificar a cada instrumento, pero dentro de cada sección no hay secciones dentro, sino que esta todos los temas en el mismo bloque
 
-3 – Identificación de usuarios
+### 3 – Identificación de usuarios
 
 Como en toda comunidad al haber tantos usuarios intercambiando pensamientos no todos tienen las mismas intenciones, por lo tanto, para mantener el control vamos a establecer una jerarquía de usuarios. La clase de usuario dependerá de factores como antigüedad, buen comportamiento, mal comportamiento, ayuda a los usuarios, antigüedad, etc.
 A continuación, los listaremos las clases de usuarios que existirán.
@@ -75,15 +75,15 @@ Usuarios confiables: Ya que en nuestro foro se podrá vender y comprar se busca 
 Usuarios con preguntas: Al ser un foro también necesitamos de persona que necesitan resolver sus preguntas.
 
 
-4 – Escenarios de uso
+### 4 – Escenarios de uso
 
-Escenario 1 (Venta de Artículos)
+## Escenario 1 (Venta de Artículos)
 Frente a este escenario el usuario que quiere en este caso vender puede ir a la sección del foro de ‘Ventas’ en donde podrá crear una nueva publicación donde deberá colocar información obligatoria sobre el artículo. Al crearla se le pedirá que ingrese el precio, su ubicación, si hace envíos, teléfono, correo, una breve descripción. Además, tendrá la posibilidad de cargar imágenes de su artículo para que los usuarios compradores puedan tener mayor información.
 
-Escenario 2 (Inicio de debate)
+## Escenario 2 (Inicio de debate)
 Frente a este escenario el usuario que quiera iniciar un debate tendrá que ir a la sección de ‘Debates’ y crear una nueva publicación sobre su consulta. Esto se podrá siempre y cuando este suscripto a nuestro foro.
 
-Escenario 3 (Denunciar publicación)
+## Escenario 3 (Denunciar publicación)
 Este escenario es un poco particular ya que no todos los usuarios pueden hacerlo. Solo podrán hacerlos aquellos que tengan el perfil habitual o superior a este. Cada comentario o publicación tendrá la posibilidad de ser denunciada siempre y cuando se ingrese un motivo de denuncia.
 Esta denuncia luego será evaluada por usuarios del tipo moderador o administrador y se tomaran acciones a seguir. Estas pueden ser notificaciones a los usuarios informándole sus malos comportamientos o en el caso de ya tener notificaciones previas se procederá a expulsar temporalmente o permanentemente de la comunidad.
 
