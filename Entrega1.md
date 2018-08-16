@@ -67,7 +67,7 @@ Usuarios: son aquellos que ya han confirmado a través del correo su suscripció
 Habituales: son aquellos que más participan en publicaciones y tiene una cierta puntuación en la comunidad. Estos podrán denunciar comentarios y publicaciones como también puntuar usuarios.
 Colaboradores: son aquellos que eran usuarios habituales y por elevar su antigüedad en el foro, nivel de respuesta y actividad se les ha subido el nivel.
 Moderadores:  Además de las acciones que pueden hacer los perfiles anteriores podrán expulsar a usuarios solo temporalmente, eliminar comentarios y publicaciones. Se encargarán de mover temas de secciones en el caso que no estén en la sección correcta.
-Administradores: Además de las acciones que pueden hacer los perfiles anteriores podrán expulsar a usuarios permanentemente, bajar de nivel de perfil a usuarios, modificar visualmente nuestro foto, crear nuevas secciones.
+Administradores: Además de las acciones que pueden hacer los perfiles anteriores podrán expulsar a usuarios permanentemente, bajar de nivel de perfil a usuarios, modificar visualmente nuestro foro, crear nuevas secciones.
 
 A continuación, listaremos tres ejemplos de personas que nos interesen que accedan a nuestra comunidad:
 Usuarios con conocimiento: Nos interesan este tipo de personas para que puedan responder consultas a la comunidad que puedan decir sus opiniones, experiencia, etc.
