@@ -7,3 +7,9 @@ Los estados en los que puede pasar un usuario son los siguiente:
 ⦁	Eliminado: A este estado pasan los usuarios  por acción del superusuario.
 
 ![](http://subirimagen.me/uploads/20180921195357.png)
+
+**Diagrama de flujo de paginas de registro**
+
+Inicialmente cuando se ingresa al sitio estamos parados en la portada. Si seleccionamos el botón ‘Registrarse’ nos rediccionara a la pagina de registro (Post/Registro). En el registro se les solicitara ingresar datos necesarios para el registro, si surge algún error te alertara y te dejara en la misma pagina. En el caso que los datos sean validos se enviara un correo para que el usuario confirme su registro.
+
+![](http://subirimagen.me/uploads/20180921195528.png)
